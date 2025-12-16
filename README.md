@@ -1,28 +1,47 @@
-# Python Mini Project 
-This is a simple python project which are mostly used in CLi Project 
-simply add your name add name place in double_corts
+# Python Mini Projects
 
-# Gift Generator
-The image_git.py is a program file which combine two photo and make a motion gift 
+A collection of simple Python projects for practice and learning, ranging from games to utility scripts.
 
-# Word Guess Game
-In this game the user find the word from word bank which is a list of the word.
-here few word are used for testing user can append the length according to its need
+## Project List
 
-# Grocery Store
-This is a simple project for practing the logic of if_else
-In this project i simple dashbord are made Total bill of user calculated
+### Games
+*   **Tic Tac Toe** (`tic_tac_toe.py`): A classic 2-player Tic Tac Toe game played in the console.
+*   **Rock Paper Scissors** (`rock_paper_scissors.py`): Play Rock, Paper, Scissors against the computer.
+*   **Hangman** (`hangman.py`): The classic word guessing game where you have limited lives to guess the word.
+*   **Quiz Game** (`quiz_game.py`): A simple general knowledge quiz.
+*   **Word Guess Game** (`word_Guess_Game.py`): Guess the hidden word from a predefined list.
+*   **Dice Roll** (`dice_roll.py`): Simulates rolling a six-sided die using the `random` module.
 
-# Youtube_Video_downloader
-This is a smimple project Which is very useful for download any youtube video in any formet 
-Simply paste your link choose your formet and boom start downloading
+### Utilities
+*   **YouTube Video Downloader** (`Youtube_Video_downloader.py`): A script to download YouTube videos using `yt-dlp`.
+*   **To-Do List** (`todo_list.py`): A simple command-line task manager to view, add, and remove tasks.
+*   **Password Generator** (`password_generator.py`): Generates secure random passwords with customizable length.
+*   **Contact Book** (`contact_book.py`): A simple application to manage contacts (add, view, search).
+*   **Countdown Timer** (`countdown_timer.py`): A simple countdown timer that takes input in seconds.
+*   **GIF Creator** (`image_gif.py`): Creates an animated GIF from a list of images using `imageio`.
+*   **Banner Generator** (`banner.py`): Generates ASCII art banners from text using `pyfiglet`.
+*   **Grocery Store** (`grocery store.py`): A simple billing system simulation for a grocery store.
 
-# Contact book 
-this is a simple project for the practicing of the list with loop and conditional statement
+## Dependencies
 
-# Count Down Timer 
-this is a simple project in which time module used and make a simple count down time which take time in second from user and start counting revers to 1
+Some projects require external libraries. You can install them using pip:
 
-# Dice Roll 
-This is the simple project realted to the dice of lubo 
-in which random module are used which show digit evey time between 1 to 6
+```bash
+pip install pyfiglet imageio yt-dlp
+```
+
+### Note on YouTube Downloader
+The YouTube downloader requires [ffmpeg](https://ffmpeg.org/) to be installed on your system for merging audio and video formats in some cases.
+
+## Usage
+
+Run any script using python:
+
+```bash
+python <script_name>.py
+```
+
+Example:
+```bash
+python tic_tac_toe.py
+```
